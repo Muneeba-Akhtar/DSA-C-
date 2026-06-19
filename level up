@@ -1,0 +1,10 @@
+#include <iostream>// pre processor  directive
+using namespace std;
+
+int main() {
+     int age;   //it will print a random\garbage value if no value given
+     cout<<"Enter the age:";
+     cin>>age;// taking input
+     cout<<age;//printing
+    return 0;
+}
